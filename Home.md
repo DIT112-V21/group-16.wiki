@@ -1,4 +1,4 @@
-List of Milestones:
+**List of Milestones:**
 
 Obstacle avoidance: https://github.com/DIT112-V21/group-16/milestone/1
 
