@@ -1,0 +1,15 @@
+It should be possible to maneuver the vehicle manually in any direction and speed by a joystick. The joystick allows the user to drive up to a certain speed.
+## Functional Requirements
+
+* The vehicle should be able to move forwards and backwards. 
+* The vehicle should be able to move right and left
+* The vechile should be able to accelerate in any given direction. 
+* The vechile should be able to decelerate in any given direction. 
+* The vehicle should be able to stop. 
+
+## Non-Functional Requirements
+* The vehicle should react within 3 seconds when given an instruction from the user through the app. 
+
+## Related user stories
+
+## Other issues 
