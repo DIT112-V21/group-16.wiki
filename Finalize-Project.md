@@ -25,6 +25,13 @@ Finalizing the project in terms of all the documentation, features specification
 
 ***
 ## **Related user stories** 
+* [Group report](https://github.com/DIT112-V21/group-16/issues/93)
+* [Refining pull requests](https://github.com/DIT112-V21/group-16/issues/78)
+* [Finalize readme file](https://github.com/DIT112-V21/group-16/issues/58)
+* [Code clean up](https://github.com/DIT112-V21/group-16/issues/59)
+* [Final product demo ](https://github.com/DIT112-V21/group-16/issues/60)
+* [Finalize features specification](https://github.com/DIT112-V21/group-16/issues/73)
+
 
 ***
 ## **Other issues** 
