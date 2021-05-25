@@ -14,3 +14,9 @@ The car will pick up trash until its bag is full and thereafter empty it and con
 
 1. The cars bag will be filled up when the car has traveled 200 meters within its cleaning location.
 
+***
+## **Related user stories** 
+
+***
+## **Other issues** 
+
