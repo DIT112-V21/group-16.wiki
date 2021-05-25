@@ -1,6 +1,6 @@
 Finalizing the project in terms of all the documentation, features specification, and demos.
 
-**## Functional requirements:**
+## **Functional requirements:**
 
 ***
 1. The project will have a README file which explains the "why?, what?, how?" of the Project.
@@ -11,13 +11,13 @@ Finalizing the project in terms of all the documentation, features specification
 
 
 
-**## Non-functional requirements:**
+## **Non-functional requirements:**
 
 ***
 1. The final product demo will have a business aspect to it.
 2. All documentation within the Project is in English.
 
-**## Constraints:**
+##  **Constraints:**
 
 ***
 1. The product must be delivered by 30th of June, 2021.
