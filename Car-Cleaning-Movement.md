@@ -19,6 +19,8 @@ The car will clean a certain area based any chosen size, pattern movement and sp
 * [Car turning on the spot](https://github.com/DIT112-V21/group-16/issues/30)
 * [Basic cleaning patterns](https://github.com/DIT112-V21/group-16/issues/44)
 * [Garbage bag status bar](https://github.com/DIT112-V21/group-16/issues/51)
+* [Text field for inputting size](https://github.com/DIT112-V21/group-16/issues/81)
+* [Clean in different velocities](https://github.com/DIT112-V21/group-16/issues/46)
 
 ***
 ## **Other issues** 
