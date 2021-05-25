@@ -15,8 +15,12 @@ When the car comes to a close proximity to an object such as a rock or tree it w
 
 ***
 ## **Related user stories** 
+* [detect and avoid obstacles](https://github.com/DIT112-V21/group-16/issues/4)
+* [Integrate more sensors](https://github.com/DIT112-V21/group-16/issues/29)
 
 ***
 ## **Other issues** 
-
+* [Basic avoidance sketch ](https://github.com/DIT112-V21/group-16/issues/9)
+[Unable to take further input after avoiding obstacle](https://github.com/DIT112-V21/group-16/issues/15)
+[Car turning on the spot](https://github.com/DIT112-V21/group-16/issues/30)
 
