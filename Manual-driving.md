@@ -11,7 +11,10 @@ It should be possible to maneuver the vehicle manually in any direction and spee
 * The vehicle should react within 3 seconds when given an instruction from the user through the app. 
 
 ## Related user stories
-[vehicle can drive and stop](https://github.com/DIT112-V21/group-16/issues/5)
-
+* [vehicle can drive and stop](https://github.com/DIT112-V21/group-16/issues/5)
+* [Change velocity of the vehicle](https://github.com/DIT112-V21/group-16/issues/6)
+* [Vehicle can go in different directions](https://github.com/DIT112-V21/group-16/issues/7)
+* [Car Movement (Joystick UI)](https://github.com/DIT112-V21/group-16/issues/65)
 
 ## Other issues 
+* [Vehicle goes backwards when it's supposed to go forward](https://github.com/DIT112-V21/group-16/issues/22)
