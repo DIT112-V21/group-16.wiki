@@ -9,5 +9,6 @@
 * [TDM App](https://github.com/DIT112-V21/group-16/milestone/4)
 * [Finalize project](https://github.com/DIT112-V21/group-16/milestone/5)
 
-# Documentation 
+## Documentation 
+* [Class Diagram](https://github.com/DIT112-V21/group-16/wiki/Class-Diagram)
 
