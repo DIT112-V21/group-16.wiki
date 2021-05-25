@@ -1,4 +1,4 @@
-When the car comes to a close proximity to an object such as a rock or tree it will do a 90 degree turn and continue moving on it's set path to scan for trash. 
+When the car comes to a close proximity to an object such as a rock or tree it will start turning 40 degrees until there is no obstacle anymore and then continue moving on it's set path to scan for trash. 
 
 
 ***
