@@ -20,5 +20,11 @@ Finalizing the project in terms of all the documentation, features specification
 **## Constraints:**
 
 ***
-1. The product must be delivered by 6th of June, 2021.
+1. The product must be delivered by 30th of June, 2021.
 2. The final product demo must be a Youtube video.
+
+***
+## **Related user stories** 
+
+***
+## **Other issues** 
