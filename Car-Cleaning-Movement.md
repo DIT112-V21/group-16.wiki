@@ -18,6 +18,7 @@ The car will pick up trash until its bag is full and thereafter empty it and con
 ## **Related user stories** 
 * [Car turning on the spot](https://github.com/DIT112-V21/group-16/issues/30)
 * [Basic cleaning patterns](https://github.com/DIT112-V21/group-16/issues/44)
+* [Garbage bag status bar](https://github.com/DIT112-V21/group-16/issues/51)
 
 ***
 ## **Other issues** 
