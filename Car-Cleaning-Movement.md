@@ -16,7 +16,11 @@ The car will pick up trash until its bag is full and thereafter empty it and con
 
 ***
 ## **Related user stories** 
+* [Car turning on the spot](https://github.com/DIT112-V21/group-16/issues/30)
+* [Basic cleaning patterns](https://github.com/DIT112-V21/group-16/issues/44)
 
 ***
 ## **Other issues** 
+* [Not being able to call pattern method](https://github.com/DIT112-V21/group-16/issues/80)
+* [Not being able to execute other methods when patterns is being executed](https://github.com/DIT112-V21/group-16/issues/88)
 
