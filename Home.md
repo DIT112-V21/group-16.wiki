@@ -6,7 +6,7 @@
 * [Obstacle avoidance](https://github.com/DIT112-V21/group-16/wiki/Obstacle-avoidance-feature)
 * [App Connectivity](https://github.com/DIT112-V21/group-16/milestone/2)
 * [Car "Cleaning" Movements](https://github.com/DIT112-V21/group-16/milestone/3)
-* [TDM App](https://github.com/DIT112-V21/group-16/milestone/4)
+* [TDM App](https://github.com/DIT112-V21/group-16/wiki/TDM-App)
 * [Finalize project](https://github.com/DIT112-V21/group-16/milestone/5)
 
 ## Documentation 
