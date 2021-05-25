@@ -1,18 +1,18 @@
-The car will pick up trash until its bag is full and thereafter empty it and continue with its function.
+The car will clean a certain area based any chosen size, pattern movement and speed. 
 
 ***
 ## **Functional requirements:**
-
-1. The car will pick up trash in different locations.
-2. The car will pick up trash in a set pattern.
-3. The car will empty its bag in a designated spot when the bag is full.
-4. The car will finish with its cleaning procedure when told to stop.
+* The car will clean any size of are based on the user's request
+* The car will clean at any velocity based on the user's request 
+* The car will clean in a set pattern.
+* The app will inform the user when the bag capacity is full
+* The car will empty the bag on spot and reset the bag capacity 
 
 ***
 
 ## **Non-functional requirements:**
 
-1. The cars bag will be filled up when the car has traveled 200 meters within its cleaning location.
+1. The cars bag will be filled up when the car has traveled 100 meters within its cleaning location.
 
 ***
 ## **Related user stories** 
