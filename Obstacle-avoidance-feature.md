@@ -13,4 +13,10 @@ When the car comes to a close proximity to an object such as a rock or tree it w
 1. The car will stop and do a 90 degree turn before hitting an obstacle.
 2. The car stops 1 meter away from objects.
 
+***
+## **Related user stories** 
+
+***
+## **Other issues** 
+
 
