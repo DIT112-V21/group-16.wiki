@@ -2,7 +2,7 @@ The repository incorporates continuous integration (CI) through GitHub Actions i
 
 ***
 ## **Functional requirements:**
-- Arduino CI will build the arduino sketch smartcar.ino every push and pull request. 
+- Arduino CI will build the arduino sketch smartcar.ino every push. 
 - Android CI will build the android app every push and pull request. 
 
 ***
@@ -11,3 +11,4 @@ The repository incorporates continuous integration (CI) through GitHub Actions i
 
 ***
 ## **Related user stories** 
+[CI workflow for app](https://github.com/DIT112-V21/group-16/issues/33)
