@@ -22,6 +22,7 @@ The TDM Android app allows users to make the car clean different locations.
 * [Distance log in app](https://github.com/DIT112-V21/group-16/issues/43)
 * [Autonomous layout for app](https://github.com/DIT112-V21/group-16/issues/45)
 * [Pop up window for camera view](https://github.com/DIT112-V21/group-16/issues/64)
+* [Garbage bag status bar](https://github.com/DIT112-V21/group-16/issues/51)
 
 
 ***
