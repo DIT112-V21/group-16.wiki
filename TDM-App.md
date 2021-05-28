@@ -31,7 +31,7 @@ The TDM Android app allows users to make the car clean different locations.
 * [Ultrasound front distance not showing on UI screen](https://github.com/DIT112-V21/group-16/issues/67)
 * [Camera window not working in auto screen](https://github.com/DIT112-V21/group-16/issues/86)
 * [Change background when clicking on a button](https://github.com/DIT112-V21/group-16/issues/83)
-* [Can't create pull request.](https://github.com/DIT112-V21/group-16/issues/24)
+* [Unable to upload app](https://github.com/DIT112-V21/group-16/issues/24)
 
 
 
