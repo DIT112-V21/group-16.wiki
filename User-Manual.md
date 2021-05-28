@@ -48,6 +48,10 @@ By choosing Manual Mode you will be transferred to the below screen
 <img width="201" alt="cam" src="https://user-images.githubusercontent.com/81272931/119992581-fd5d9600-bfca-11eb-9842-4f106bc7105a.png">
 
 
+
+
+## Auto mode 
+
 2. Auto mode
  
 By choosing the Auto mode you will encounter the bellow screen 
@@ -68,6 +72,3 @@ By choosing the Auto mode you will encounter the bellow screen
 <img width="195" alt="velocity" src="https://user-images.githubusercontent.com/81272931/119995030-79f17400-bfcd-11eb-8d45-5785fd713f88.png">
 
 
-
-
-## Auto mode 
