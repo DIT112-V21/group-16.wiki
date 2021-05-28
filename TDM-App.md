@@ -1,17 +1,17 @@
-The TDM Android app allows users to make the car clean different locations.
+The functions of the TDM android app are versatile, something that can be reflected in the users possibility to set it off in either automated mode or decide to have complete control over it manually. In addition to the two available modes, the user also has a clear overview of what is going on during manual cleaning mode through features such as: a video streaming service, garbage bag capacity, speed indicator, distance log, and an obstacle avoidance warner. 
 
 ## **Functional Requirements**
-
 ***
-
-1. The app will have a button to make the car start cleaning automatically, also a function to make it stop the automated cleaning.
-2. The app will have a button to make the car go into manual mode.
-3. The user will be updated/notified on the progress of the cleaning.
+1. The app will have a screen where the user can choose either automated or manual cleaning mode. 
+2. The app will have a garbage capacity meter in both screens. 
+3. The app will display a distance log in the manual screen. 
+4. The app will display a speed log in the manual screen. 
+5. The app will display an obstacle detection log. 
+6. The app will enable the user to view a video stream through clicking on a button in the manual screen. 
 
 ## **Non-functional requirements**
 
 ***
-
 1. 90% of users will be able to use the application with ease.
 2. The app will be compatible with Android devices.
 3. The buttons and layout of the application should have a smooth and user-friendly look.
