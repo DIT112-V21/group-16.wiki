@@ -1,4 +1,4 @@
-It should be possible to maneuver the vehicle manually in any direction and speed by a joystick. The joystick allows the user to drive up to a certain speed.
+It should be possible to maneuver the vehicle manually in any direction and speed by a joystick. The joystick allows the user to drive up to a certain speed. The user should also have the option to switch between idle/cleaning mode. 
 
 ## Functional Requirements
 
