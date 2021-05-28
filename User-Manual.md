@@ -16,6 +16,7 @@ By opening the TDM application we will encounter the following page
 <img width="202" alt="cleaningoption" src="https://user-images.githubusercontent.com/81272931/119890811-90012500-bf38-11eb-8582-dcd09fb14fe8.png">
 
 1. Manual Mode
+
 By choosing Manual Mode you will be transferred to the below screen 
 
 <img width="198" alt="bin" src="https://user-images.githubusercontent.com/81272931/119890815-9099bb80-bf38-11eb-8f33-0f6550b0d4a0.png">
