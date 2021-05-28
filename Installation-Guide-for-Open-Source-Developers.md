@@ -17,4 +17,4 @@ There are few things to go through before getting start:
 - [ultrasounds](https://github.com/platisd/smartcar_shield/tree/master/examples/sensors/ultrasounds)
 
 ### Documentation 
--please check [here](https://github.com/platisd/smartcar_shield/tree/master/docs)
+- please check [here](https://github.com/platisd/smartcar_shield/tree/master/docs)
