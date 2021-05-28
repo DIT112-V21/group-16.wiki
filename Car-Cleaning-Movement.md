@@ -25,4 +25,5 @@ The car will clean a certain area based any chosen size, pattern movement and sp
 ## **Other issues** 
 * [Not being able to call pattern method](https://github.com/DIT112-V21/group-16/issues/80)
 * [Not being able to execute other methods when patterns is being executed](https://github.com/DIT112-V21/group-16/issues/88)
+* [Bag progress and inward pattern](https://github.com/DIT112-V21/group-16/issues/107)
 
