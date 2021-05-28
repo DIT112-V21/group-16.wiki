@@ -50,8 +50,6 @@ By choosing Manual Mode you will be transferred to the below screen
 
 
 ## Auto mode 
-
-2. Auto mode
  
 By choosing the Auto mode you will encounter the bellow screen 
 
