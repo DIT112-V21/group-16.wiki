@@ -7,6 +7,7 @@ It should be possible to maneuver the vehicle manually in any direction and spee
 * The vechile should be able to accelerate in any given direction. 
 * The vechile should be able to decelerate in any given direction. 
 * The vehicle should be able to stop. 
+* It should be possible for the user to switch between idle/cleaning mode.
 
 ## Non-Functional Requirements
 * The vehicle should react within 3 seconds when given an instruction from the user through the app. 
@@ -16,6 +17,8 @@ It should be possible to maneuver the vehicle manually in any direction and spee
 * [Change velocity of the vehicle](https://github.com/DIT112-V21/group-16/issues/6)
 * [Vehicle can go in different directions](https://github.com/DIT112-V21/group-16/issues/7)
 * [Car Movement (Joystick UI)](https://github.com/DIT112-V21/group-16/issues/65)
+* [Switching mode between idle/cleaning](https://github.com/DIT112-V21/group-16/issues/82)
+
 
 ## Other issues 
 * [Vehicle goes backwards when it's supposed to go forward](https://github.com/DIT112-V21/group-16/issues/22)
