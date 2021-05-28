@@ -15,4 +15,5 @@ After downloading Arduino IDE open it and follow [these instructions](https://gi
 - [odometer](https://github.com/platisd/smartcar_shield/tree/master/examples/sensors/odometer)
 - [ultrasounds](https://github.com/platisd/smartcar_shield/tree/master/examples/sensors/ultrasounds)
 
-# For documentation please check [here](https://github.com/platisd/smartcar_shield/tree/master/docs)
+# Documentation 
+-please check [here](https://github.com/platisd/smartcar_shield/tree/master/docs)
