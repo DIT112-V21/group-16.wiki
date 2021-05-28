@@ -1,5 +1,4 @@
-## Manual Mode
-Thank you for choosing TDM Automated Cleaning System!
+### Thank you for choosing TDM Automated Cleaning System!
 * Download the TDM app 
 * Turn on the car
 * Open the TDM app 
@@ -15,7 +14,7 @@ By opening the TDM application we will encounter the following page
 
 <img width="202" alt="cleaningoption" src="https://user-images.githubusercontent.com/81272931/119890811-90012500-bf38-11eb-8582-dcd09fb14fe8.png">
 
-1. Manual Mode
+## Manual Mode
 
 By choosing Manual Mode you will be transferred to the below screen 
 
