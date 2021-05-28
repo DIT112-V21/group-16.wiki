@@ -17,6 +17,7 @@ When the car comes to a close proximity to an object such as a rock or tree it w
 ## **Related user stories** 
 * [detect and avoid obstacles](https://github.com/DIT112-V21/group-16/issues/4)
 * [Integrate more sensors](https://github.com/DIT112-V21/group-16/issues/29)
+* [Car turning left or right depending on obstacle](https://github.com/DIT112-V21/group-16/issues/32)
 
 ***
 ## **Other issues** 
