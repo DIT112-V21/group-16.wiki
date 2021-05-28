@@ -21,7 +21,6 @@ The TDM Android app allows users to make the car clean different locations.
 * [Set up app ](https://github.com/DIT112-V21/group-16/issues/17)
 * [Distance log in app](https://github.com/DIT112-V21/group-16/issues/43)
 * [Autonomous layout for app](https://github.com/DIT112-V21/group-16/issues/45)
-* [Acceleration in app](https://github.com/DIT112-V21/group-16/issues/46)
 * [Pop up window for camera view](https://github.com/DIT112-V21/group-16/issues/64)
 
 
@@ -32,6 +31,7 @@ The TDM Android app allows users to make the car clean different locations.
 * [Camera window not working in auto screen](https://github.com/DIT112-V21/group-16/issues/86)
 * [Change background when clicking on a button](https://github.com/DIT112-V21/group-16/issues/83)
 * [Unable to upload app](https://github.com/DIT112-V21/group-16/issues/24)
+
 
 
 
