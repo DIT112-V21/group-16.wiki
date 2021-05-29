@@ -1,8 +1,9 @@
-# TDM's Wiki 
+# Welcome to TDM's Wiki page
+<img width="474" alt="wiki" src="https://user-images.githubusercontent.com/72136631/120046110-be066800-c011-11eb-9f25-372a45625343.png">
 
 ## Introduction
 
-## Milestones/Features
+## Milestones
 * [Manual Cleaning](https://github.com/DIT112-V21/group-16/wiki/Manual-cleaning)
 * [Car "Cleaning" Movements](https://github.com/DIT112-V21/group-16/wiki/Car-Cleaning-Movement)
 * [Obstacle avoidance](https://github.com/DIT112-V21/group-16/wiki/Obstacle-avoidance-feature)
