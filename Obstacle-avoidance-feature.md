@@ -4,8 +4,8 @@ When the car comes to a close proximity to an object such as a rock or tree it w
 ***
 ## **Functional requirements**
 
-1. The car will stop before it touches an obstacle and do a turn before continuing to clean.
-2. The car will avoid obstacles whilst cleaning.
+1. The car should avoid obstacles whilst cleaning in manual mode.
+2. The car should stop before it touches an obstacle and do a turn before continuing to clean.
 
 ***
 ## **Non-functional requirements**
