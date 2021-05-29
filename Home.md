@@ -1,5 +1,6 @@
 # Welcome to TDM's Wiki page
-<img width="474" alt="wiki" src="https://user-images.githubusercontent.com/72136631/120046110-be066800-c011-11eb-9f25-372a45625343.png">
+
+![Drawing (8)](https://user-images.githubusercontent.com/72136631/120086909-7c45f200-c0e3-11eb-9487-ae5b460eac21.png)
 
 ## Introduction
 
