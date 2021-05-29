@@ -33,7 +33,10 @@ Finalizing the project in terms of all the documentation, features specification
 ***
 
 ## **Related documentation**
-* [User manual](https://github.com/DIT112-V21/group-16/wiki/User-Manual)
-* [Get started]()
+*  [Get started](https://github.com/DIT112-V21/group-16/wiki/Installation-Guide)
+*  [Installation Guide for Open Source Developers](https://github.com/DIT112-V21/group-16/wiki/Installation-Guide-for-Open-Source-Developers)
+*  [User Manual](https://github.com/DIT112-V21/group-16/wiki/User-Manual)
+*  [Class Diagram](https://github.com/DIT112-V21/group-16/wiki/Class-Diagram)
+*  [Read me](https://github.com/DIT112-V21/group-16)
 
 
