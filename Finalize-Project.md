@@ -3,13 +3,11 @@ Finalizing the project in terms of all the documentation, features specification
 ## **Functional requirements**
 
 ***
-1. The project will have a README file which explains the "why?, what?, how?" of the Project.
-2. The project will have a final product demo which presents the functionalities of the system.
-3. The project will have a user manual and installation guide.
-4. The project will have milestones that explain relevant aspects of the system.
-5. The project will have a wiki page which contains the milstones.
-
-
+1. The project should have a README file which explains the "why?, what?, how?" of the Project.
+2. The project should have a final product demo which presents the functionalities of the system.
+3. The project should have a user manual and installation guide.
+4. The project should have milestones that explain relevant aspects of the system.
+5. The project should have a wiki page which contains the milstones.
 
 ## **Non-functional requirements**
 
@@ -31,5 +29,11 @@ Finalizing the project in terms of all the documentation, features specification
 * [Code clean up](https://github.com/DIT112-V21/group-16/issues/59)
 * [Final product demo ](https://github.com/DIT112-V21/group-16/issues/60)
 * [Finalize features specification](https://github.com/DIT112-V21/group-16/issues/73)
+
+***
+
+## **Related documentation**
+* [User manual](https://github.com/DIT112-V21/group-16/wiki/User-Manual)
+* [Get started]()
 
 
