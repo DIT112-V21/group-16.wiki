@@ -7,7 +7,7 @@ The repository incorporates continuous integration (CI) through GitHub Actions i
 
 ***
 
-## **Functional requirements**
+## **Non-Functional requirements**
 1. The CI should build the arduino sketch and android app 99% of times 
 2. The CI should find errors 97 % of times. 
 
