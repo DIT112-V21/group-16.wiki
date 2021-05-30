@@ -13,7 +13,7 @@ The following steps show how to download, install and run TDM.
 ### Step 2:
 #### Installing dependencies:
 ##### Option 1:
-* clone [this](https://github.com/DIT112-V21/group-16) repository
+* clone [this repository](https://github.com/DIT112-V21/group-16)
 
 ##### Option 2:
 * Download [TDM](https://github.com/DIT112-V21/group-16) as a zip file and unzip it
