@@ -1,21 +1,19 @@
-When the vehicle is in close proximity (100 cm) to an object such as a rock or tree and is heading towards it, it will then start turning 40 degrees until the vehicle is no longer in risk of colliding with the obstacle and then the vehicle will continue moving on its set path to scan for trash. If the vehicle encounters another obstacle while turning and there is a chance of collision as the obstacle is too close (less than 30cm) then the vehicle will turn 90 degrees on the spot instead of 40 degrees to avoid colliding with that obstacle.
-
+When the vehicle is in close proximity (100 cm) to an object such as a rock or tree and is heading towards it, it will stop and prevent the TDM hitting an obstacle. After stoping the user in the manual mode and steers the TDM in arbitrary direction to clean the remaining area.
 ***
 ## **Functional requirements**
 
 1. The vehicle should avoid obstacles whilst cleaning in manual mode.
-2. The vehicle should stop and avoid crashing in to an obstacle by turning and then continuing to clean.
-3. The vehicle should be able to start turning within the threshold of 100 cm before the obstacle.
+2. The vehicle should be able to move in arbitrary direction after stopping to prevent the obstacle crashing.
+3. The vehicle should be able to stop within the threshold of 100 cm before the obstacle. 
 
 
 
 ***
 ## **Non-functional requirements**
 
-1. The vehicle will stop and do a 90 degree turn before hitting an obstacle.
-2. The vehicle stops 1 meter away from objects.
-3. The vehicle shall be more efficient while turning in order to clean a closer area to the obstacle.
-4. The vehicle should diagnose the obstacle at an efficient distance.
+1. The vehicle should diagnose the obstacle at an efficient distance.
+2. The vehicle should easily detect the obstacles.
+
 
 ***
 ## **Related user stories** 
