@@ -12,3 +12,7 @@ The repository incorporates continuous integration (CI) through GitHub Actions i
 ***
 ## **Related user stories** 
 [CI workflow for app](https://github.com/DIT112-V21/group-16/issues/33)
+
+## Usage Example
+
+As part of a development team, I have historically been in groups where clashes and conflicts have ocurred due to us pushing and working on similar code. But since integrating the principle of continous integration, I've found that that has lessened a great deal since then. One could see it as a sort of a safety net that reduces risk and improves overall quality of teamwork and code while maintaining a healthy development pace.
