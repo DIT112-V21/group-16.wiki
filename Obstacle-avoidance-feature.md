@@ -25,3 +25,11 @@ When the vehicle is in close proximity (100 cm) to an object such as a rock or t
 ## **Other issues** 
 * [Basic avoidance sketch ](https://github.com/DIT112-V21/group-16/issues/9)
 * [Unable to take further input after avoiding obstacle](https://github.com/DIT112-V21/group-16/issues/15)
+
+***
+
+## Milestone 
+[Obstacle avoidance](https://github.com/DIT112-V21/group-16/milestone/1)
+
+***
+
