@@ -7,7 +7,7 @@ Finalizing the project in terms of all the documentation, features specification
 2. The project should have a final product demo which presents the functionalities of the system.
 3. The project should have a user manual and installation guide.
 4. The project should have milestones that explain relevant aspects of the system.
-5. The project should have a wiki page which contains the milstones.
+5. The project should have a wiki page which contains the milestones.
 
 ## **Non-functional requirements**
 
