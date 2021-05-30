@@ -53,7 +53,7 @@ The following steps show how to download, install and run TDM.
 ***
 ### Step 7:
 #### You can now use the app to drive the vehicle
-* For more information on how to use the app you can visit [User Manual(https://github.com/DIT112-V21/group-16/wiki/User-Manual)
+* For more information on how to use the app you can visit [User Manual](https://github.com/DIT112-V21/group-16/wiki/User-Manual)
 
 
 
