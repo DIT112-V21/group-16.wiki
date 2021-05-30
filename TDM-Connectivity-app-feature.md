@@ -10,6 +10,7 @@ The app will allow the user to communicate with, and control the car.
 ## **Non-functional requirements**
 
 1. The car should respond to the application's command within two seconds.
+2. The app and the emulator shall successfully connect 90% of the time.
 
 ***
 ## **Related user stories** 
@@ -19,3 +20,5 @@ The app will allow the user to communicate with, and control the car.
 ***
 ## **Other issues** 
 * [Traveled distance through MQTT](https://github.com/DIT112-V21/group-16/issues/52)
+
+## Milestone 
