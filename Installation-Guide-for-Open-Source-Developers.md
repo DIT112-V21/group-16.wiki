@@ -16,7 +16,7 @@ The SMCE-gd emulator is the necessary environement which you will need in order 
 - [MacOs](https://github.com/ItJustWorksTM/smce-gd/wiki/MacOS-setup)
 
 _Tip:_ _- You can do you first sketch base on_ [this example.](https://github.com/ItJustWorksTM/smce-gd/wiki/Compiling-a-sketch)
-2
+
 ***
 
 ## 3. Install TDM app 
