@@ -24,6 +24,7 @@ The app allows the user to choose a pattern movement, the size of the area and s
 * [Basic cleaning patterns](https://github.com/DIT112-V21/group-16/issues/44)
 * [Text field for inputting size](https://github.com/DIT112-V21/group-16/issues/81)
 * [Clean in different velocities](https://github.com/DIT112-V21/group-16/issues/46)
+* [Autonomous layout for app](https://github.com/DIT112-V21/group-16/issues/45)
 
 ***
 ## **Other issues** 
