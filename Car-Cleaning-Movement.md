@@ -2,15 +2,15 @@ The app allows the user to choose a pattern movement, the size of the area and s
 
 ***
 ## **Functional requirements:**
-* The app will allow the user to input a size of area that the car should clean
-* The vehicle will clean any size of area based on the user's input
-* The vehicle will clean at any velocity based on the user's input
-* The app will display 2 different patterns so that the user can choose one
-* The vehicle will follow one cleaning pattern at a time
-* The vehicle will follow the patterns and clean the area automatically and autonomously
-* The app will inform the user when the garbage bag capacity is full
-* The app will allow the user to empty the garbage bag whenever
-* The vehicle will empty the garbage bag on the spot and reset the bag capacity 
+* The app should allow the user to input a size of area that the car should clean
+* The vehicle shall clean any size of area based on the user's input
+* The vehicle shall clean at any velocity based on the user's input
+* The app should display 2 different patterns so that the user can choose one
+* The vehicle should follow one cleaning pattern at a time
+* The vehicle should follow the patterns and clean the area automatically and autonomously
+* The app should inform the user when the garbage bag capacity is full
+* The app should allow the user to empty the garbage bag whenever
+* The vehicle should empty the garbage bag on the spot and reset the bag capacity 
 
 ***
 
