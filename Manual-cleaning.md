@@ -1,18 +1,20 @@
-It should be possible to maneuver the vehicle manually in any direction and speed by a joystick. The joystick allows the user to drive up to a certain speed. The user should also have the option to switch between idle/cleaning mode. 
+The app allows the user to control and meneuver the vehicle manually in any direction and speed easily using the joystick in order to clean specific areas more efficiently. It also allows the user to accelerate to a certain speed using the joystick allowing them to clean at different speeds in a simple and easy way. The app also has a feature which allows the user to choose between idle and cleaning mode. The idle option allows the user to control the vehicle without cleaning in order to prevent the vehicle from filling up its garbage bag when cleaning is not required, while the cleaning mode allows the vehicle to start cleaning again. 
 
-## Functional Requirements
-
-* The vehicle should be able to move forwards and backwards. 
-* The vehicle should be able to move right and left
-* The vechile should be able to accelerate in any given direction. 
-* The vechile should be able to decelerate in any given direction. 
+## **Functional Requirements**
+***
+* The vehicle should be able to move in any given direction
+* The vehicle should be able to accelerate in any given direction. 
+* The vehicle should be able to decelerate in any given direction. 
 * The vehicle should be able to stop. 
-* It should be possible for the user to switch between idle/cleaning mode.
+* It should be possible for the user to switch between idle mode and cleaning mode.
+* The vehicle should be operable in both idle and cleaning modes
 
-## Non-Functional Requirements
+## **Non-Functional Requirements**
+***
 * The vehicle should react within 3 seconds when given an instruction from the user through the app. 
 
-## Related user stories
+## **Related user stories**
+***
 * [Vehicle can drive and stop](https://github.com/DIT112-V21/group-16/issues/5)
 * [Change velocity of the vehicle](https://github.com/DIT112-V21/group-16/issues/6)
 * [Vehicle can go in different directions](https://github.com/DIT112-V21/group-16/issues/7)
@@ -20,6 +22,7 @@ It should be possible to maneuver the vehicle manually in any direction and spee
 * [Switching mode between idle/cleaning](https://github.com/DIT112-V21/group-16/issues/82)
 
 
-## Other issues 
+## **Other issues**
+***
 * [Vehicle goes backwards when it's supposed to go forward](https://github.com/DIT112-V21/group-16/issues/22)
 * [Unable to take further input after avoiding obstacle](https://github.com/DIT112-V21/group-16/issues/15)
