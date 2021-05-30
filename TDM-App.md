@@ -35,8 +35,11 @@ The functions of the TDM android app are versatile, something that can be reflec
 * [Unable to upload app](https://github.com/DIT112-V21/group-16/issues/24)
 
 ***
+
 ## Milestone 
 [Milestone - TDM Application](https://github.com/DIT112-V21/group-16/milestone/4)
+
+***
 
 ### Auto Mode
 <img width="195" alt="auto (3)" src="https://user-images.githubusercontent.com/72136631/120035903-a0300780-bfff-11eb-8bdc-5d40abb1a458.png">
