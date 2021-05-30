@@ -5,7 +5,6 @@
 ## Introduction
 Hi, and welcome to TDM's wiki page! Here you can find information about the process of the project and how it functions.
 
-
 ## Milestones
 * [Manual Cleaning](https://github.com/DIT112-V21/group-16/wiki/Manual-cleaning)
 * [Car "Cleaning" Movements](https://github.com/DIT112-V21/group-16/wiki/Car-Cleaning-Movement)
@@ -15,11 +14,14 @@ Hi, and welcome to TDM's wiki page! Here you can find information about the proc
 * [Finalize project](https://github.com/DIT112-V21/group-16/wiki/Finalize-Project)
 * [Continuous integration](https://github.com/DIT112-V21/group-16/wiki/Continuous-integration)
 
-
-## Documentation 
-* [Class Diagram](https://github.com/DIT112-V21/group-16/wiki/Class-Diagram)
+## Get Started 
 * [User Manual](https://github.com/DIT112-V21/group-16/wiki/User-Manual)
 * [Get Started](https://github.com/DIT112-V21/group-16/wiki/Installation-Guide)
+* [Installation Guide for Open Source Developers](https://github.com/DIT112-V21/group-16/wiki/Installation-Guide-for-Open-Source-Developers)
+
+## The Product 
+- [Product Description](https://github.com/DIT112-V21/group-16/wiki/Product-Description)
+- [Class Diagram](https://github.com/DIT112-V21/group-16/wiki/Class-Diagram)
 
 ## Development Team 
 - [Eun Young Cho](https://github.com/Young799)
