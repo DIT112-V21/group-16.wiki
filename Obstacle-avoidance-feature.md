@@ -5,13 +5,18 @@ When the car comes to a close proximity to an object such as a rock or tree it w
 ## **Functional requirements**
 
 1. The car should avoid obstacles whilst cleaning in manual mode.
-2. The car should stop before it touches an obstacle and do a turn before continuing to clean.
+2. The car should stop before it touches an obstacle and does a turn before continuing to clean.
+3. The car should be able to start turning within the threshold 100 cm before the obstacle.
+4. The car should be able to turn 90 degrees on the spot when after turning to avoid an obstacle it diagnoses another obstacle closer than 30 cm.
+
 
 ***
 ## **Non-functional requirements**
 
 1. The car will stop and do a 90 degree turn before hitting an obstacle.
 2. The car stops 1 meter away from objects.
+3. The car shall turn efficiently to clean closer area to the obstacle.
+4. The car should diagnose the obstacle at efficient distance.
 
 ***
 ## **Related user stories** 
