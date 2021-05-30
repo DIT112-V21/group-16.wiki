@@ -30,5 +30,10 @@ The app allows the user to control and meneuver the vehicle manually in any dire
 ## **Milestone**
 [Milestone - Manual cleaning](https://github.com/DIT112-V21/group-16/milestone/7)
 
+***
+
+## Usage Example 
+You're a cleaning supervisor who is also a brand new owner of the TDM Vehicle. With the sparse amount of time on your hands you thought you'd give the manual cleaning mode a go. It's a nifty feature for those who want to get things done in a short amount of time due to it's versatile functions, and as a byproduct of that also do the vehicle a favor by saving bag capacity! You start the TDM up and find yourself cleaning specific locations one after the other with accuracy you never before thought was possible! 
+
 ### Manual Mode
 <img width="198" alt="manu" src="https://user-images.githubusercontent.com/72136631/120035517-08cab480-bfff-11eb-9c58-33e3168219be.png">
