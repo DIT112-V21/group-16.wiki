@@ -5,7 +5,7 @@
 ## Introduction
 Hi, and welcome to TDM's wiki page! Here you can find information about the process of the project and how it functions.
 
-Follow the link to get to our [ReadMe](https://github.com/DIT112-V21/group-16)
+Follow the link to get to our [README](https://github.com/DIT112-V21/group-16)
 
 ## Milestones
 * [Manual Cleaning](https://github.com/DIT112-V21/group-16/wiki/Manual-cleaning)
