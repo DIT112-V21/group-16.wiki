@@ -1,4 +1,4 @@
-When the car comes to a close proximity to an object such as a rock or tree it will start turning 40 degrees until there is no obstacle anymore and then continue moving on it's set path to scan for trash. If the car encounter another obstacle while turning and that obstacle be too close (less than 30 cm) then instead of 40 degrees it will turn 90 degrees on spot to avoid hitting that.
+When the car comes to close proximity (100 cm) to an object such as a rock or tree it will start turning 40 degrees until there is no obstacle anymore and then continue moving on its set path to scan for trash. If the car encounters another obstacle while turning and that obstacle be too close (less than 30 cm) then instead of 40 degrees it will turn 90 degrees on the spot to avoid hitting that.
 
 
 ***
@@ -15,8 +15,8 @@ When the car comes to a close proximity to an object such as a rock or tree it w
 
 1. The car will stop and do a 90 degree turn before hitting an obstacle.
 2. The car stops 1 meter away from objects.
-3. The car shall turn efficiently to clean closer area to the obstacle.
-4. The car should diagnose the obstacle at efficient distance.
+3. The car shall turn efficiently to clean a closer area to the obstacle.
+4. The car should diagnose the obstacle at an efficient distance.
 
 ***
 ## **Related user stories** 
