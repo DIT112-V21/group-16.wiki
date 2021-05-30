@@ -31,3 +31,14 @@ The app allows the user to choose a pattern movement, the size of the area and s
 * [Not being able to execute other methods when patterns is being executed](https://github.com/DIT112-V21/group-16/issues/88)
 * [Bag progress and inward pattern](https://github.com/DIT112-V21/group-16/issues/107)
 
+***
+#Milestone 
+[Milestone - Car Cleaning Movements](https://github.com/DIT112-V21/group-16/milestone/3)
+
+***
+
+### Auto Mode
+<img width="195" alt="auto (3)" src="https://user-images.githubusercontent.com/72136631/120035903-a0300780-bfff-11eb-8bdc-5d40abb1a458.png">
+
+
+
