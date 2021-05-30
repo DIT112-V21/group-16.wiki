@@ -17,6 +17,6 @@
 ## Documentation 
 * [Class Diagram](https://github.com/DIT112-V21/group-16/wiki/Class-Diagram)
 * [User Manual](https://github.com/DIT112-V21/group-16/wiki/User-Manual)
-* [Installation Guide](https://github.com/DIT112-V21/group-16/wiki/Installation-Guide)
+* [Get Started](https://github.com/DIT112-V21/group-16/wiki/Installation-Guide)
 
 
