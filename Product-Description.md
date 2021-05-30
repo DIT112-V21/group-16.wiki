@@ -18,4 +18,4 @@
 - It will also be possible to take manual control of the vehicle by using a joystick.'
 - The project uses c++, and kotlin as source code. 
 
-**
+***
