@@ -25,5 +25,7 @@ The connectivity feature allows intertwinement between the car and the android a
 ## **Other issues** 
 * [Traveled distance through MQTT](https://github.com/DIT112-V21/group-16/issues/52)
 
+***
+
 ## Milestone 
 * [Milestone - App connectivity](https://github.com/DIT112-V21/group-16/milestones)
