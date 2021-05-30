@@ -1,22 +1,23 @@
-When the car comes to close proximity (100 cm) to an object such as a rock or tree it will start turning 40 degrees until there is no obstacle anymore and then continue moving on its set path to scan for trash. If the car encounters another obstacle while turning and that obstacle be too close (less than 30 cm) then instead of 40 degrees it will turn 90 degrees on the spot to avoid hitting that.
-
+When the vehicle is in close proximity (100 cm) to an object such as a rock or tree and is heading towards it, it will then start turning 40 degrees until the vehicle is no longer in risk of colliding with the obstacle and then the vehicle will continue moving on its set path to scan for trash. If the vehicle encounters another obstacle while turning and there is a chance of collision as the obstacle is too close (less than 30cm) then the vehicle will turn 90 degrees on the spot instead of 40 degrees to avoid colliding with that obstacle.
 
 ***
 ## **Functional requirements**
 
-1. The car should avoid obstacles whilst cleaning in manual mode.
-2. The car should stop before it touches an obstacle and does a turn before continuing to clean.
-3. The car should be able to start turning within the threshold 100 cm before the obstacle.
-4. The car should be able to turn 90 degrees on the spot when after turning to avoid an obstacle it diagnoses another obstacle closer than 30 cm.
+1. The vehicle should avoid obstacles whilst cleaning in manual mode.
+2. The vehicle should avoid obstacles whilst cleaning in automatic mode
+3. The vehicle should stop and avoid crashing in to an obstacle by turning and then continuing to clean.
+4. The vehicle should be able to start turning within the threshold of 100 cm before the obstacle.
+5. The vehicle should be able to turn 90 degrees after its initial turn if it senses another obstacle is within 30 cm while turning, to avoid collision
+
 
 
 ***
 ## **Non-functional requirements**
 
-1. The car will stop and do a 90 degree turn before hitting an obstacle.
-2. The car stops 1 meter away from objects.
-3. The car shall turn efficiently to clean a closer area to the obstacle.
-4. The car should diagnose the obstacle at an efficient distance.
+1. The vehicle will stop and do a 90 degree turn before hitting an obstacle.
+2. The vehicle stops 1 meter away from objects.
+3. The vehicle shall be more efficient while turning in order to clean a closer area to the obstacle.
+4. The vehicle should diagnose the obstacle at an efficient distance.
 
 ***
 ## **Related user stories** 
