@@ -22,6 +22,11 @@ Finalizing the project in terms of all the documentation, features specification
 2. The final product demo must be a Youtube video.
 
 ***
+## Milestone 
+[Finalize project](https://github.com/DIT112-V21/group-16/milestone/5)
+
+*** 
+
 ## **Related issues** 
 * [Group report](https://github.com/DIT112-V21/group-16/issues/93)
 * [Refining pull requests](https://github.com/DIT112-V21/group-16/issues/78)
