@@ -2,16 +2,16 @@ The app allows the user to control and meneuver the vehicle manually in any dire
 
 ## **Functional Requirements**
 ***
-* The vehicle should be able to move in any given direction
-* The vehicle should be able to accelerate in any given direction. 
-* The vehicle should be able to decelerate in any given direction. 
-* The vehicle should be able to stop. 
-* It should be possible for the user to switch between idle mode and cleaning mode.
-* The vehicle should be operable in both idle and cleaning modes
+1. The vehicle should be able to move in any given direction
+2. The vehicle should be able to accelerate in any given direction. 
+3. The vehicle should be able to decelerate in any given direction. 
+4. The vehicle should be able to stop. 
+5. It should be possible for the user to switch between idle mode and cleaning mode.
+6. The vehicle should be operable in both idle and cleaning modes
 
 ## **Non-Functional Requirements**
 ***
-* The vehicle should react within 3 seconds when given an instruction from the user through the app. 
+1. The vehicle should react within 3 seconds when given an instruction from the user through the app. 
 
 ## **Related user stories**
 ***
