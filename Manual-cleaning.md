@@ -26,3 +26,9 @@ The app allows the user to control and meneuver the vehicle manually in any dire
 ***
 * [Vehicle goes backwards when it's supposed to go forward](https://github.com/DIT112-V21/group-16/issues/22)
 * [Unable to take further input after avoiding obstacle](https://github.com/DIT112-V21/group-16/issues/15)
+
+## **Milestone**
+[Milestone - Manual cleaning](https://github.com/DIT112-V21/group-16/milestone/7)
+
+### Manual Mode
+<img width="198" alt="manu" src="https://user-images.githubusercontent.com/72136631/120035517-08cab480-bfff-11eb-9c58-33e3168219be.png">
