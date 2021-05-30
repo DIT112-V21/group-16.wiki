@@ -37,6 +37,9 @@ The app allows the user to choose a pattern movement, the size of the area and s
 
 ***
 
+## Usage Example 
+Are you tired of doing cleaning the old fashioned way? Or perhaps have a restless feline companion in your hosehold? Fret not. For TDM's automated cleaning mode has arrived. With a customizable velocity meter and a multitude (two) of cleaning patterns at your disposal. You'll get things done in no time, in a stylish fashion, and in one that will never cease to amuse that old rascal cat of yours. 
+
 ### Auto Mode
 <img width="195" alt="auto (3)" src="https://user-images.githubusercontent.com/72136631/120035903-a0300780-bfff-11eb-8bdc-5d40abb1a458.png">
 
