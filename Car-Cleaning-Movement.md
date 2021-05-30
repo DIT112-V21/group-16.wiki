@@ -32,7 +32,7 @@ The app allows the user to choose a pattern movement, the size of the area and s
 * [Bag progress and inward pattern](https://github.com/DIT112-V21/group-16/issues/107)
 
 ***
-#Milestone 
+## Milestone 
 [Milestone - Car Cleaning Movements](https://github.com/DIT112-V21/group-16/milestone/3)
 
 ***
