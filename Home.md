@@ -16,7 +16,7 @@ _Follow the link to get to our_ [README](https://github.com/DIT112-V21/group-16)
 * [Finalize project](https://github.com/DIT112-V21/group-16/wiki/Finalize-Project)
 * [Continuous integration](https://github.com/DIT112-V21/group-16/wiki/Continuous-integration)
 
-Follow the link to get to [Milestones](https://github.com/DIT112-V21/group-16/milestones)
+_Follow the link to get to_ [Milestones](https://github.com/DIT112-V21/group-16/milestones)
 
 ## Get Started 
 * [User Manual](https://github.com/DIT112-V21/group-16/wiki/User-Manual)
