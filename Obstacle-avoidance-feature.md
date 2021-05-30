@@ -29,7 +29,7 @@ When the vehicle is in close proximity (100 cm) to an object such as a rock or t
 ***
 
 ## Milestone 
-- [Obstacle avoidance](https://github.com/DIT112-V21/group-16/milestone/1)
+[Obstacle avoidance](https://github.com/DIT112-V21/group-16/milestone/1)
 
 ***
 
