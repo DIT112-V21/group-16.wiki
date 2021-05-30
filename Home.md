@@ -19,4 +19,11 @@
 * [User Manual](https://github.com/DIT112-V21/group-16/wiki/User-Manual)
 * [Get Started](https://github.com/DIT112-V21/group-16/wiki/Installation-Guide)
 
+## Development Team 
+- [Eun Young Cho](https://github.com/Young799)
+- [Mohammad Zandkarimi](https://github.com/Mozand)
+- [Jina Dawood](https://github.com/JinaDawood)
+- [Alexander Andreasson](https://github.com/gusandalce)
+- [Adam Magnus](https://github.com/gusmagadc)
+
 
