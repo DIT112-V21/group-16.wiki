@@ -15,3 +15,6 @@
    - Select the smartcar.ino file from the TDM repository and compile the sketch
 6. Select "Start" once the compiling is complete
 7. You are now done and ready to use TDM
+
+### **How to setup and get started.**
+***
