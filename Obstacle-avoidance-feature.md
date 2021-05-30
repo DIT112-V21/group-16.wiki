@@ -4,10 +4,8 @@ When the vehicle is in close proximity (100 cm) to an object such as a rock or t
 ## **Functional requirements**
 
 1. The vehicle should avoid obstacles whilst cleaning in manual mode.
-2. The vehicle should avoid obstacles whilst cleaning in automatic mode
-3. The vehicle should stop and avoid crashing in to an obstacle by turning and then continuing to clean.
-4. The vehicle should be able to start turning within the threshold of 100 cm before the obstacle.
-5. The vehicle should be able to turn 90 degrees after its initial turn if it senses another obstacle is within 30 cm while turning, to avoid collision
+2. The vehicle should stop and avoid crashing in to an obstacle by turning and then continuing to clean.
+3. The vehicle should be able to start turning within the threshold of 100 cm before the obstacle.
 
 
 
