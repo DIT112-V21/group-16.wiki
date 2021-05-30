@@ -7,9 +7,9 @@
 ## Milestones
 * [Manual Cleaning](https://github.com/DIT112-V21/group-16/wiki/Manual-cleaning)
 * [Car "Cleaning" Movements](https://github.com/DIT112-V21/group-16/wiki/Car-Cleaning-Movement)
+* [TDM App](https://github.com/DIT112-V21/group-16/wiki/TDM-App)
 * [Obstacle avoidance](https://github.com/DIT112-V21/group-16/wiki/Obstacle-avoidance-feature)
 * [App Connectivity](https://github.com/DIT112-V21/group-16/wiki/TDM-Connectivity-app-feature)
-* [TDM App](https://github.com/DIT112-V21/group-16/wiki/TDM-App)
 * [Finalize project](https://github.com/DIT112-V21/group-16/wiki/Finalize-Project)
 * [Continuous integration](https://github.com/DIT112-V21/group-16/wiki/Continuous-integration)
 
