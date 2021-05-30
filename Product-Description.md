@@ -1,12 +1,11 @@
 ### What we are going to make.
-- We are going to make an autonomous driven vehichle witht the purpose of cleaning in dorr areas. The vehicle will have a manual controlled option that implements obstacle avoidance and a joystick to manouver with. The automated controll function will feature 2 "Cleaning Pattern" they are a zig zag type pattern and a square pattern allowing the user to adapt the automation to what is best suited for their envoirnement. Furthermore the user can input the size field of the area they wish to clean as well as the velocity. 
-- The vehicle will be controlled through an android app connected through an mqtt broker. 
+We are going to make an autonomous driven vehichle witht the purpose of cleaning in dorr areas. The vehicle will have a manual controlled option that implements obstacle avoidance and a joystick to manouver with. The automated controll function will feature 2 "Cleaning Pattern" they are a zig zag type pattern and a square pattern allowing the user to adapt the automation to what is best suited for their envoirnement. Furthermore the user can input the size field of the area they wish to clean as well as the velocity. The vehicle will be controlled through an android app connected through an mqtt broker. 
 
 ***
 
 ### Why we will make it. 
-- We will create a trash disposing vehicle with the purpose of mitigating human labour and making cleaning commersial or outdoor areas easier to clean.
-- We want it to be a complementary to the many other traditional methods use which are often not as good for the environment.
+We will create a trash disposing vehicle with the purpose of mitigating human labour and making cleaning commersial or outdoor areas easier to clean.
+We want it to be a complementary to the many other traditional methods use which are often not as good for the environment.
 
 ***
 
