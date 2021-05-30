@@ -28,4 +28,4 @@ The connectivity feature allows intertwinement between the car and the android a
 ***
 
 ## Milestone 
-* [Milestone - App connectivity](https://github.com/DIT112-V21/group-16/milestones)
+[Milestone - App connectivity](https://github.com/DIT112-V21/group-16/milestones)
