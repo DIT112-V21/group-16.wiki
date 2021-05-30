@@ -1,12 +1,16 @@
-The car will clean a certain area based any chosen size, pattern movement and speed. 
+The app allows the user to choose a pattern movement, the size of the area and speed of which the car will clean. The app gives the user 2 options for pattern movement, "zig zag" and "inwards", which allows the vehicle to follow the pattern and clean autonomously. The app also allows the user to input a size of the area (in m^2) for the vehicle to clean as well as the app displays a slider allowing the user to change the velocity by sliding the bar depending on velocity they would like.
 
 ***
 ## **Functional requirements:**
-* The car will clean any size of are based on the user's request
-* The car will clean at any velocity based on the user's request 
-* The car will clean in a set pattern.
-* The app will inform the user when the bag capacity is full
-* The car will empty the bag on spot and reset the bag capacity 
+* The app will allow the user to input a size of area that the car should clean
+* The vehicle will clean any size of area based on the user's input
+* The vehicle will clean at any velocity based on the user's input
+* The app will display 2 different patterns so that the user can choose one
+* The vehicle will follow one cleaning pattern at a time
+* The vehicle will follow the patterns and clean the area automatically and autonomously
+* The app will inform the user when the garbage bag capacity is full
+* The app will allow the user to empty the garbage bag whenever
+* The vehicle will empty the garbage bag on the spot and reset the bag capacity 
 
 ***
 
