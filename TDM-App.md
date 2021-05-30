@@ -21,7 +21,6 @@ The functions of the TDM android app are versatile, something that can be reflec
 ## **Related user stories** 
 * [Set up app ](https://github.com/DIT112-V21/group-16/issues/17)
 * [Distance log in app](https://github.com/DIT112-V21/group-16/issues/43)
-* [Autonomous layout for app](https://github.com/DIT112-V21/group-16/issues/45)
 * [Pop up window for camera view](https://github.com/DIT112-V21/group-16/issues/64)
 * [Garbage bag status bar](https://github.com/DIT112-V21/group-16/issues/51)
 * [Update app layout](https://github.com/DIT112-V21/group-16/issues/34)
@@ -39,7 +38,11 @@ The functions of the TDM android app are versatile, something that can be reflec
 ## Milestone 
 [Milestone - TDM Application](https://github.com/DIT112-V21/group-16/milestone/4)
 
-***
+*** 
+
+## Usage Example
+As a cleaning supervisor I'd like to be aware of what is going on during cleaning, especially when im driving the vehicle myself. I mean i wouldn't want to find myself driving a car without a rear view mirror would i now? No problem, TDM's got me overed. Into our application we've integrated a streaming service that in realtime that allows you to monitor your surrounding. In addition to that we also have obstacle avoidance prompter, a speedometer, and a nifty little tracker that let's you know how far you've travelled. 
+
 
 ### Auto Mode
 <img width="195" alt="auto (3)" src="https://user-images.githubusercontent.com/72136631/120035903-a0300780-bfff-11eb-8bdc-5d40abb1a458.png">
