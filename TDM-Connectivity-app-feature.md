@@ -3,8 +3,8 @@ The app will allow the user to communicate with, and control the car.
 ***
 ## **Functional requirements**
 
-1. The app will send requests to the car for manual movement.
-2. The app will send requests to the car to initiate a cleaning pattern.
+1. The app should send requests to the car for manual movement.
+2. The app should send requests to the car to initiate a cleaning pattern.
 
 ***
 ## **Non-functional requirements**
